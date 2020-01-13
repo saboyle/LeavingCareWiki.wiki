@@ -1,6 +1,6 @@
 # Welcome to the LeavingCareWiki wiki!
 
-![Leaving Care Image](http://clipart-library.com/clipart/40366.htm)
+![Leaving Care Image](http://clipart-library.com/image_gallery/40366.jpg)
 
 ## Leaving Care?
 
