@@ -1,12 +1,14 @@
 # Welcome to the LeavingCareWiki wiki!
 
+![Leaving Care Image](http://clipart-library.com/clipart/40366.htm)
+
 ## Leaving Care?
 
 This wiki has links to websites giving information about the support available to you if you’re leaving care, or if you’ve already left and are under 25, so you can set yourself up for a successful future.
 
 ## Topics
 
-* [What Next](http://)
+* [What Next](https://github.com/saboyle/LeavingCareWiki/wiki/What-Next)
 * [Education & Training](http://)
 * [Housing / Homelessness](http://)
 * [Money](http://)
