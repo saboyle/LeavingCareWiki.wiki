@@ -11,7 +11,7 @@ This wiki has links to websites giving information about the support available t
 * [What Next](https://github.com/saboyle/LeavingCareWiki/wiki/What-Next)
 * [Education & Training](https://github.com/saboyle/LeavingCareWiki/wiki/Employment)
 * [Housing / Homelessness](https://github.com/saboyle/LeavingCareWiki/wiki/Housing)
-* [Money](http://)
+* [Money](https://github.com/saboyle/LeavingCareWiki/wiki/Money)
 * [Employment](http://)
 * [Health](http://)
 * [Law & Police](http://)
