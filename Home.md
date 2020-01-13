@@ -14,4 +14,4 @@ This wiki has links to websites giving information about the support available t
 * [Money](https://github.com/saboyle/LeavingCareWiki/wiki/Money)
 * [Employment](https://github.com/saboyle/LeavingCareWiki/wiki/Employment)
 * [Health](https://github.com/saboyle/LeavingCareWiki/wiki/Health)
-* [Law & Police](http://)
+* [Law & Police](https://github.com/saboyle/LeavingCareWiki/wiki/Law-&-Police)
